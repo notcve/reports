@@ -35,3 +35,4 @@ rounded creatively, or written from memory. The same data is searchable at
 | 19 | Nov 12–19, 2026 | [weekly/2026-11-19.md](weekly/2026-11-19.md) |
 | 20 | Nov 19–26, 2026 | [weekly/2026-11-26.md](weekly/2026-11-26.md) |
 | M 2026-11 | Nov 1 – Dec 1, 2026 | [monthly/2026-11.md](monthly/2026-11.md) |
+| 21 | Nov 26 – Dec 3, 2026 | [weekly/2026-12-03.md](weekly/2026-12-03.md) |
