@@ -37,3 +37,4 @@ rounded creatively, or written from memory. The same data is searchable at
 | M 2026-11 | Nov 1 – Dec 1, 2026 | [monthly/2026-11.md](monthly/2026-11.md) |
 | 21 | Nov 26 – Dec 3, 2026 | [weekly/2026-12-03.md](weekly/2026-12-03.md) |
 | 22 | Dec 3–10, 2026 | [weekly/2026-12-10.md](weekly/2026-12-10.md) |
+| 23 | Dec 10–17, 2026 | [weekly/2026-12-17.md](weekly/2026-12-17.md) |
